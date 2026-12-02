@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-03",
   "scope": "精选阅读清单，并非系统综述或穷尽性检索。文献来自领域研究者，不代表本站自有成果。",
   "papers": [
     {
@@ -8596,11 +8596,60 @@
       "review_status": "auto",
       "added": "2026-11-28",
       "id": "L125"
+    },
+    {
+      "title": "In situ engineered PANI/g-C3N4 heterojunction photoactive cathodes for high-performance photo-rechargeable zinc-ion batteries",
+      "heading": "新近文献 · 待研读",
+      "tags": [
+        "auto",
+        "heterojunction"
+      ],
+      "kind": "期刊文献",
+      "material": "请查阅原文材料体系",
+      "summary": "标题匹配光辅助或光充电锌离子储能主题，书目信息来自 Crossref。自动收录尚未经过人工研读，实验结论请以原文为准。",
+      "note": "请核对光照条件、器件类型及暗态对照；自动收录不代表已验证论文结论。",
+      "authors": [
+        "Xinri Sun",
+        "Jiahao Han",
+        "Handa Song",
+        "Junxuan Zhang",
+        "Yuchi Guo",
+        "Wenjun Zhang",
+        "Yiming Bai",
+        "Jinli Qiao",
+        "Jong Min Kim",
+        "Guicheng Liu"
+      ],
+      "citationAuthors": [
+        "Sun, Xinri",
+        "Han, Jiahao",
+        "Song, Handa",
+        "Zhang, Junxuan",
+        "Guo, Yuchi",
+        "Zhang, Wenjun",
+        "Bai, Yiming",
+        "Qiao, Jinli",
+        "Kim, Jong Min",
+        "Liu, Guicheng"
+      ],
+      "journal": "Chemical Engineering Journal",
+      "year": 2026,
+      "publication_date": "2026-12",
+      "volume": "549",
+      "issue": "",
+      "pages": "182622",
+      "doi": "10.1016/j.cej.2026.182622",
+      "url": "https://doi.org/10.1016/j.cej.2026.182622",
+      "source": "https://api.crossref.org/works/10.1016%2Fj.cej.2026.182622",
+      "abstract": "",
+      "review_status": "auto",
+      "added": "2026-12-03",
+      "id": "L126"
     }
   ],
   "curated_checked_on": "2026-10-15",
-  "last_checked_at": "2026-12-01T16:14:06.839049+00:00",
-  "last_added_count": 0,
+  "last_checked_at": "2026-12-02T21:41:09.826280+00:00",
+  "last_added_count": 1,
   "curated_expansion": {
     "date": "2026-10-13",
     "added_count": 31,

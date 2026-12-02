@@ -1251,3 +1251,13 @@ Binhe Wang; Hongjia Chi; Siqi Zhang; Xin Li; Yanli Chen; Huilian Liu; Lili Yang;
 标题匹配光辅助或光充电锌离子储能主题，书目信息来自 Crossref。自动收录尚未经过人工研读，实验结论请以原文为准。
 
 阅读提示：请核对光照条件、器件类型及暗态对照；自动收录不代表已验证论文结论。
+
+## L126 · 新近文献 · 待研读
+
+电池分类：锌基相关文献 · 文献类型：待分类
+
+Xinri Sun; Jiahao Han; Handa Song; Junxuan Zhang; Yuchi Guo; Wenjun Zhang; Yiming Bai; Jinli Qiao; Jong Min Kim; Guicheng Liu. In situ engineered PANI/g-C3N4 heterojunction photoactive cathodes for high-performance photo-rechargeable zinc-ion batteries. *Chemical Engineering Journal*, 2026. [DOI](https://doi.org/10.1016/j.cej.2026.182622) · [Crossref 元数据](https://api.crossref.org/works/10.1016%2Fj.cej.2026.182622)
+
+标题匹配光辅助或光充电锌离子储能主题，书目信息来自 Crossref。自动收录尚未经过人工研读，实验结论请以原文为准。
+
+阅读提示：请核对光照条件、器件类型及暗态对照；自动收录不代表已验证论文结论。
